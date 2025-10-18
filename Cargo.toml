@@ -1,0 +1,11 @@
+[package]
+name = "rselinux"
+version = "0.1.0"
+authors = ["Rahul Sandhu"]
+edition = "2024"
+license = "GPL-2.0"
+homepage = "https://github.com/tungstenos/rselinux"
+repository = "https://github.com/tungstenos/rselinux.git/"
+description = "SELinux userspace library"
+
+[dependencies]
